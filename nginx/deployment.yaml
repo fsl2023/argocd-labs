@@ -6,7 +6,7 @@ spec:
   replicas: 3
   selector:
     matchLabels:
-      app: nginx:invalid-version
+      app: nginx
   template:
     metadata:
       labels:
@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:1.28
+          image: nginx:1.28::invalid-version
           ports:
             - containerPort: 80
